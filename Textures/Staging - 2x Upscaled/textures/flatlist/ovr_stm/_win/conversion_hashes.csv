@@ -288,6 +288,7 @@ filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,u
 004a86e8,87f2e267fb8587dd161166d3fa33e80945290aa1,242c68122bd197ef3745faa1378ae25dcd0b91f3,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 004aaff4,ff868e3aa2100fb78473ccbd8d537ab60dbac32f,0aa9db84705fda9a50617d19aacadff99a7ccc0a,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 004ab5f7,f86abbf2b7daf39d2d6bbf82cb0cc82214cb92e1,0f9cbf1ee1f3d18870cb8773c126bc5736a1a6dd,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
+004b19de,37eeb2140357bc8f63c8a39eab3fd72217b22672,5b9aaffb1590e0a9d388af804a45b70fd46a7593,true,Self Remade\Finalized\Dont demaster\Duel,false,true,5,remarci_4x,false,0,false,
 004b43bd,3aa9001640131ed02348c07648129aa85e1bb036,121e17998b50fcf2faabbbb078167d1e946bf45d,true,mc textures\OPAQUE\bp_remade\no_mip_fixes\ui,true,true,5,remarci_4x,false,0,false,false
 004ba845,046320c3072ddc6390fa5ac50dcc9977d35ce7bd,9d2c362b9002af5a2b3bc5e19609a31827971743,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 004baff4,b5187c1df7b9baa867e5f8f2b716103bc9c042ce,89b0402bc3e2ff816563b4db03ecce4ed99e72d8,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
@@ -330,6 +331,7 @@ filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,u
 0053d847,833a6815222a0f3244301d07de5d919a10c1749c,6100448c45f8b06620b64f46392ae0b3d1777283,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 0054a42f,60e7ec2962a62d009040ac12cc5a4927cd4b3084,f7f4f7234a433cb319bf7ba94712ad9378802451,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 0054adda,49c8d9c85b15043284c82be689ae749eae036f9f,33f11a8af2af863243caabe2b2ebd13047f50ba7,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
+0055000c,0d4dc9a2ec0c29f8a2f41a63be821765fa8c8410,986d78d098468760ee4935fed1fb63af9859e755,true,Self Remade\Finalized\Dont demaster\Duel,false,true,5,remarci_4x,false,0,false,
 00554e27,aa5f896d881abb242c0baef3c746265ea62624b9,34356e7b8fdfa8afe6e381b705d6dfa860194efc,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00554e2f,fe3748152eae1d9ec3333a3f31f533d5e8bfcc83,b224ad1834e408476ee00a45df6ab10a33496178,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00569c02,8fd0851b322e2de47466375d2f3c0bed8972acf3,27ac2ae6e8d74e83185d99ebdeb6d9e983db5a2f,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
@@ -653,9 +655,11 @@ filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,u
 00a94f5e_f6cff5cddca8988f1ba264b290df94fe,f46dc6e147404ababb9fc9c908199821cc0a9d1f,af021776b2e3b4b0eea01c519cf49136b0af414e,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00a9962e,2404e42b565a8ee4fec87de556deb434386adfc2,979da2a23f35ba6075d20dc00f7876a63c16fd5f,true,mc textures\OPAQUE\bp_remade\no_mip_fixes\ui,true,true,5,remarci_4x,false,0,false,false
 00aa0f17,49aa269b1b87235bace7569988e77323c57637c8,5484f36e93e0999917baf898a573732217a2079a,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
+00aa70ec,856beee7b6ef5fa93cfffeb748c0c8a22871bdb7,bf9728e1061c78db4cde3fc42be78e84b4369040,true,Self Remade\Finalized\Dont demaster\Duel,true,true,5,remarci_4x,false,0,false,
 00aaaff3,f2d71aee1488e4f291d8524f21d26ec2d8f62f5d,01ad1da4d5d97df1b50c2ab688a778a9f70fca55,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00ab0f17,e1a8ea58d0f718639151e2b9dcbe1acf5cc30afe,f3672ce239ced0bf76dfd24be64a00bb33667bfc,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00ab26db,213b199ee805feb72c67e64d413fab9af015eee6,72a844a9c7a341a7b606e4e6d6363af44fde9a09,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
+00ab70ec,8c1964ccbbcaa0ec23f329ad7fe23f88c464e2f9,2cf3d4d8b1df2a803c5a8f241d46b5734b7845b3,true,Self Remade\Finalized\Dont demaster\Duel,true,true,5,remarci_4x,false,0,false,
 00ab7f02,3f76e4d64ed49d38654044d2871e77608978e507,63e1abae61706a049a43ee8c5308d66f226a7b94,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00ac0f17,8cffef32f12261766261466ae796786ac109c00f,ce5fb7a5b68fe0e8ed93f4f77cbb9a06cd643f2d,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00ac298f,c4d549d1e6b655c64afc5ec89905598719ae3ac8,4dcc362031f49235b47ad25f7800fb549a174d81,true,mc textures\OPAQUE\bp_remade\no_mip_fixes\ui,true,true,5,remarci_4x,false,0,false,false
@@ -742,19 +746,24 @@ filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,u
 00bafb6e,cd06bc35286ed399d228c5069040d8b960ecc097,ccac0c4d8bbca5e601ae7befe64c6e3184dc1513,true,ps2 textures\HAS ALPHA\same sha1\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00bb35b1,9471055cfaaf7a64d8082304717ac1f15dd7e7c4,22e74cee80f2b8326c3dba0fa47a9e7b66c0868c,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00bbb0ad.img,51bc1bfb43d78c2267bd3cffe00776d8e6e81b44,108dcd6e779bb3b653e5ebc6fd0dfa0c3a8a4bbc,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
+00bca587,7c7ffdc32358d09d728e9c1d00445783dd923aa7,0575a489a3cdafa26f5fceef49d48907cc0e1027,true,Self Remade\Finalized\Dont demaster\Duel,true,true,5,remarci_4x,false,0,false,
 00bcb491,72b206673038a47bc95b5d903e46a29bbba18d50,577452d07e27d88d83f45132f47d1a84c3245ddc,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00bcf5a9,dca861ab5de2d1fa65122c759121e35646228fc4,48e8aa0a98c464a65e1ef3e53c0f48c724c36a05,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00bd49ca.img,e5c70cb4123ecec560ae684e125c20332229e6a1,71a4547052657e2966ab822bb7c2ec952bc2e039,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00bd8f40,8ec8194254ff8eb6f8c41cfa1cd9d083326283d9,f2048dedf8ea5d4210cde2b6e7165a68576021e2,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00bd963d,428619b1d29e4febb4a05eb488d886145640cfc5,0bad704cce69af1bb08b5ed81a967d932e2ef742,true,mc textures\OPAQUE\bp_remade\no_mip_fixes\ui,true,true,5,remarci_4x,false,0,false,false
+00bda587,5f5346be61bab5f65181ed0a1929b484f76c38db,ae576c2ca6e6f52374435b4b9a99caa91c9f1ecd,true,Self Remade\Finalized\Dont demaster\Duel,true,true,5,remarci_4x,false,0,false,
 00bde245,38b6919277e3b58a9f5c6c214d2288a2669919d2,a89ba5977d15e50689520ed16c7fbefdfd075c7a,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
+00bea587,ddadc4e58819756e016c75329cff71500a6a9926,5bf3c006bc723634c1c8917c53650d83a65cb893,true,Self Remade\Finalized\Dont demaster\Duel,true,true,5,remarci_4x,false,0,false,
 00bea9d9,af2942a7514a64eea6245d0aac796d861da1c230,0d0ab1a954514cb6e18af91d844afbfc411bcdd9,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00bea9dd,6458d4d79b513044a037e114cf8c5be8870d7cc9,4af17ae1a6d72b2c3c3f05b2e1e272769647e141,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00bf1537,58851f6943b5d966e59d08b6b2ffb921c145fdde,81fb0bd618ba4672547519851da58d7681304c83,true,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00bf308b,ef306f6d26a1eb42c89c58f3fa8d5a59e4b198bd,8a3e906026f6ecf9ff46ab7538295fc66d7657f5,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00bf3677,19c21559d95d134536c8fa5a104c88495c78b5cf,ff0634c2d11cb0de7f30cd1b788f466a67a0910c,true,mc textures\OPAQUE\bp_remade\no_mip_fixes\ui,true,true,5,remarci_4x,false,0,false,false
+00bfa587,02c8b784bcf789364970de9568d4923423ef0344,20bb86ff9829eeed4c13f87d80533b4c3828e5cf,true,Self Remade\Finalized\Dont demaster\Duel,true,true,5,remarci_4x,false,0,false,
 00bfa83f.img,19c70f074c04a442f318651c92c564ce090a8a11,80ff0482205f072bbb0a8e5604a40f0797894144,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c06d6f,af1b8d1880d60b9cd449b72a9bfaf56797ae1039,d3be258e65a371bc8937ad722e87879d1bd23ce0,true,ps2 textures\HAS ALPHA\same sha1\no_mip_fixes\ui,false,true,5,remarci_4x_extra_smooth,false,0,false,false
+00c0a587,5053626f42d368f1573e30277a13ff7ebed4330e,8f07e80bd347312efbbeed0841ff914abec82357,true,Self Remade\Finalized\Dont demaster\Duel,true,true,5,remarci_4x,false,0,false,
 00c0a83f.img,83dd72d52769e51dc021abb45602b39072f3a7d4,b4cd7c719fc7e55bf585f6fe01c9daa9dbc74e98,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c0be86.img,c7fe4de9825e43af14b8e2514ccacc1e3f0e54dd,6db5d5167f69e627b0dd9b0810afd254a39c25ef,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c1435d,4978097377668e22e4f9ca50baa30397533038a0,398ae9a290d910a4e60ddf4f041f906b7b2d60fc,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
@@ -762,6 +771,7 @@ filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,u
 00c14365,bbf9dafa64fbd82f48affcd87e32ec676e35f39e,09779f1fb183be5530d09acebd4c2e50595e572f,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c14369,eab21781c12d159676f4ef42963638f9902b9c6e,2176aef35a1ef8eaa5082fd34c1e27aac55d7cb5,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c19672,eba3011d794d23e0826762b57403422e9d0a48e3,a02e92ae5a7bd79b558f66910d6d9ed62667db58,true,mc textures\OPAQUE\bp_remade\no_mip_fixes\ui,true,true,5,remarci_4x,false,0,false,false
+00c1a587,1b7af1be8f01f14274711fdf31027d41192b1989,dfdd3e78a59d506d15d2d25dafe9eb72b8b15f6d,true,Self Remade\Finalized\Dont demaster\Duel,true,true,5,remarci_4x,false,0,false,
 00c1a83f.img,1df3defbf3930e9bde0830f93112ba5f2e963322,9597aef4ca1e138c8a3403e6d075c6a3f93e6c5c,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c265ba,b18cdb5d6b247c7b5489a9d308abf7b21a1c52fe,31b32e1953b7c81e3ce6e9e289ce689099aedbbc,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c2986e,6bba5cb59b26248288cb60006f1614e5260eda30,f7c095ab9837ccd66ec57b1e71cc3aef8ed687ab,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
@@ -769,11 +779,14 @@ filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,u
 00c29e1d,b6838f815f56a54d4ddf17bd082aa13846042fca,73279c319bb08dddb5ae8850d510ff46314d8db9,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c29e25,02006d121ed610cc1e1d563f8352020a6ab43d28,b2a861beeed1d57c204cb77f8c0a0469a55f32e1,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c29e29,3fe8edcd11f6523f29d318e84ac9fa00b43f6956,3cb7641fdc108aeb001c870a7b0bca63ced34760,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
+00c2a587,db83469d36810c969112f8408a115a33050d6d5b,4aa6746cbd20178969b40ded1cd11f23acb0aff3,true,Self Remade\Finalized\Dont demaster\Duel,true,true,5,remarci_4x,false,0,false,
 00c2a83f.img,924939ddd761714ff1dce9e1b42c492348d24e75,e7f1965236d54384714d57930f697ad6bf710c22,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c36f59,17111f547c3e3828c64ef26da5957ede801bfd5d,b6075864177161823bf4961cd79243fe7b36c138,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c37d79,460095fee295bd353b51eefca373068d72d0a5b3,eb61b9e9f60a7c38ddc60d505e7c1beba0ac69ac,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c39669,c350abaeaf2a64b016d34f82719af896e58483ac,e4ae55de6a208c7ea53f25711e9ce0860c65cfa6,true,mc textures\OPAQUE\bp_remade\no_mip_fixes\ui,true,true,5,remarci_4x,false,0,false,false
+00c3a587,04f0f1ce098f4ef7577f69e6357ac3742ac5b8e1,6b22c24e9e6c350a3f7b9f6a134dffdabf8313a3,true,Self Remade\Finalized\Dont demaster\Duel,true,true,5,remarci_4x,false,0,false,
 00c4a381,ce8c8d0d3cd45848a2ac3e40d9bb58753ed6f713,806592433534db5112ef37abfb5e390e02d4b775,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
+00c4a587,5b045e013fd578e432ac2270251049d8929c0b8e,f0f5c3d226b8a9df5e425d7dd158b40f0260d969,true,Self Remade\Finalized\Dont demaster\Duel,true,true,5,remarci_4x,false,0,false,
 00c60152,65ac31fa2244da5d09dc709750250999c6df9643,ef88d2b95b43ee9ab407e5a057d86a0909b37c59,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00c615d8,7c9d2acb09e85f2becc9690bcb7faaf1cba8a47c,437340750f0c18f728afc7f1b6a205b2482c5c44,true,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x_extra_smooth,false,0,false,false
 00c7f919,af7ffc2ad5e0abc3f9778ed879a5bdcfc873037c,2334c9df2b908c9195458ab8d3a06e2a5c7cca71,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
@@ -862,6 +875,7 @@ filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,u
 00daf0be,6efa230100de63004829502d2fd5e5d85c01312e,c8bbd7ed579dbe306212c9a72bbe5208f525a4d9,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00db463c,6eb36f0629986d6c6d4a9ea38346efc5df9bf11a,4db91ce29be0e846ece20d6c0e5c49b61840bb90,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00db4f16,688f8a1342027311b038a62ae5496e5ced51a6cc,2faf01fe76b88f419f189626b80705ff4c23ebe9,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
+00dba587,94bd8b309f9ae7573bd3e1379ac8b64b4846de26,5b1f2b357515d49bf85265b0b506f2a4d1bf38bd,true,Self Remade\Finalized\Dont demaster\Duel,true,true,5,remarci_4x,false,0,false,
 00dbc0b4,5b4dd20c00f78990c1d3fb779a4236489e0427bb,8b8fb1eb2d2fd3f1b86473cf3ad05b193dad8c3c,true,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00dc4f16,93e428857fe1b5ba91dd31ad6294f7803142421f,e090ac0404c64b37bdad333409b9dc4be099e1c0,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false
 00dd22e1,ab92f7dbc67ee313c1accd11d54377e671a311ad,43d4427cf77ed8937d19bdf9fcc08c9c7daa3c48,true,mc textures\HAS ALPHA\bp_remade\no_mip_fixes\ui,false,true,5,remarci_4x,false,0,false,false

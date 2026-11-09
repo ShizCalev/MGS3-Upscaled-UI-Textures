@@ -37,7 +37,7 @@ VORTEX_MODS_DIR = Path(r"C:\Vortex\metalgearsolid3mc\mods")
 
 LOCAL_SYNC_PREFIXES: dict[str, str] = {
     #"dist_2x": "MGS3 2x Upscaled UI and Menu Textures",
-    "dist_4x": "a3_ba_73_a3ba7396-f27f-4b38-8c0d-66085be486d4",
+    "dist_4x": "MGS3 4x Upscaled UI and Menu Textures",
 }
 
 IGNORED_TARGET_PATH_PREFIXES = {
